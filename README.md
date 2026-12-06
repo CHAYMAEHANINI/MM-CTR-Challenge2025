@@ -272,9 +272,7 @@ The mean predicted probability on the test set is **0.1971**, which is close to 
 .
 ├── README.md                              # this file
 ├── doc/
-│   ├── model_architecture.png             # architecture diagram
-│              
-│               
+│   ├── model_architecture.png             # architecture diagram               
 └── mmctr-task1-task2-cascade.ipynb        # full pipeline: data, Task 1, Task 2, submission
 ```
 
